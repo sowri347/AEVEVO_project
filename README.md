@@ -4,6 +4,9 @@ A pixel-perfect, fully responsive healthcare landing page built with **React 19 
 
 Achieves a **Lighthouse Performance score of 93** with Accessibility 96, Best Practices 100, and SEO 92.
 
+🚀 **Live Demo:** [https://aevevo-project.vercel.app](https://aevevo-project.vercel.app)  
+📦 **GitHub Repository:** [https://github.com/sowri347/AEVEVO_project](https://github.com/sowri347/AEVEVO_project)
+
 ---
 
 ## Features
