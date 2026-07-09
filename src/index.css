@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+/* Tell Tailwind v4 to use .dark class on <html> for dark: variant (not media query) */
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #6A5AE0;
+  --color-primary-hover: #5748CA;
+  --color-primary-light: #E8E6FC;
+  --color-primary-darkLight: #25223A;
+  
+  --color-teal: #0D9488;
+  --color-teal-hover: #0F766E;
+  --color-teal-light: #CCFBFC;
+  --color-teal-darkLight: #112F30;
+  
+  --color-darkBg: #0F0E13;
+  --color-darkBg-secondary: #17161B;
+  --color-darkBg-tertiary: #201E26;
+  
+  --color-lightBg: #F9F9FB;
+  --color-lightBg-secondary: #FFFFFF;
+  --color-lightBg-tertiary: #F0EFFD;
+  
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  --shadow-custom-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-custom-md: 0 8px 30px rgba(106, 90, 224, 0.06);
+  --shadow-custom-lg: 0 16px 40px rgba(106, 90, 224, 0.12);
+  --shadow-custom-hover: 0 20px 50px rgba(106, 90, 224, 0.18);
+  
+  --radius-lg-custom: 24px;
+  --radius-md-custom: 16px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-body bg-lightBg text-darkBg transition-colors duration-300 overflow-x-hidden antialiased;
+  }
+
+  .dark body {
+    @apply bg-darkBg text-lightBg;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold text-darkBg;
+  }
+
+  .dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
+    @apply text-lightBg;
+  }
+
+  a {
+    @apply transition-colors duration-200;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full dark:bg-zinc-800;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400 dark:bg-zinc-700;
+}
+
+@utility text-gradient-purple {
+  background: linear-gradient(135deg, #6A5AE0 0%, #B57BF3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@utility text-gradient-teal {
+  background: linear-gradient(135deg, #0D9488 0%, #2DD4BF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-6px); }
+}
