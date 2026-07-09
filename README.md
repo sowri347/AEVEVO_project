@@ -69,8 +69,8 @@ AEVEVO/
 ### 1. Clone and Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/medicare-landing-page.git
-cd medicare-landing-page
+git clone https://github.com/sowri347/AEVEVO_project.git
+cd AEVEVO_project
 npm install
 ```
 
